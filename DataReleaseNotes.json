@@ -2,6 +2,23 @@
   "HEADING": "Release Notes",
   "VERSIONS": [
     {
+      "id": "v33.0",
+      "versionNumber": "v33.0",
+      "releaseDate": "December 16, 2026",
+      "subHeadings": ["Studies"],
+      "heading": "Data Release 33.0",
+      "content": [
+        {
+          "paragraph": "Gabriella Miller Kids First Pediatric Research Program in Pediatric T-Cell Acute Lymphoblastic Leukemia - phs002276.v5.p1",
+          "list": [
+            "1,358 Participants",
+            "205,857 Files",
+            "1,128 Samples"
+          ]
+        }
+      ]
+    },
+    {
       "id": "v32.0",
       "versionNumber": "v32.0",
       "releaseDate": "October 14, 2026",
