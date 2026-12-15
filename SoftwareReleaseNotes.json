@@ -2,6 +2,25 @@
     "HEADING": "Release Notes",
     "VERSIONS": [
       {
+        "id": "GC 4.9.1",
+        "versionNumber": "v4.9.1",
+        "heading": "Software Release: GC 4.9.1",
+        "releaseDate": "December 16, 2026",
+        "subHeadings": [
+          "Release Notes - General Commons – Version GC FE Version: 4.9.1",
+          "Build Details:",
+          "FE Version: 4.9.1",
+          "BE Version: 4.9.1"
+        ],
+        "content": [
+          {
+            "list": [
+              "This patch release upgrades OpenSearch to version 1.3, improves backend notification handling, and addresses security vulnerabilities."
+            ]
+          }
+        ]
+      },
+      {
         "id": "GC 4.9.0",
         "versionNumber": "v4.9.0",
         "heading": "Software Release: GC 4.9.0",
